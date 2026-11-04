@@ -1,7 +1,7 @@
 class Student:
     def __init__(self,name):
         self.name = name
-        self.subjects = []  # Initialize an empty list for subjects
+        self.subjects = [] 
         self.marks = ()
         self.skills = set()
         self.information = {}
