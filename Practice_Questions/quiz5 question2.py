@@ -28,7 +28,6 @@ class ShoppingMall:
             final_profit = profit + bonus
 
             total_profit += final_profit
-
            
             print("Shop Name:", shop.name)
             print("Monthly Sales: Rs.", shop.sales)
