@@ -30,9 +30,8 @@ class Manager:
 
 
 # Creating objects
-manager1 = Manager("Sarah")
-
 employee1 = Employee("John", 90, 85)
 
+manager1 = Manager("Sarah")
 # Calling method
 manager1.calculate_performance(employee1)
