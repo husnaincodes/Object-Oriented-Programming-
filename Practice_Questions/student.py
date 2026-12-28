@@ -45,3 +45,43 @@ course_student2.calculate_grade()
 
 course_student1.print_student_info()
 course_student2.print_student_info()
+
+
+
+class CourseStudent:
+
+    def __init__(self, student_name, quiz_marks, assignment_marks, final_test_marks):
+        self.student_name = student_name
+        self.quiz_marks = quiz_marks
+        self.assignment_marks = assignment_marks
+        self.final_test_marks = final_test_marks
+
+    def calculate_total(self):
+        return self.quiz_marks + self.assignment_marks + self.final_test_marks
+
+    def calculate_percentage(self):
+        return (self.calculate_total() / 300) * 100
+
+    def check_result(self):
+        if self.calculate_percentage() >= 50:
+            return "Pass"
+        else:
+            return "Fail"
+
+
+# Creating two objects
+student1 = CourseStudent("Ali", 80, 70, 90)
+student2 = CourseStudent("Ahmed", 40, 50, 30)
+
+# Displaying results
+print("Student:", student1.student_name)
+print("Total:", student1.calculate_total())
+print("Percentage:", student1.calculate_percentage())
+print("Result:", student1.check_result())
+
+print("-------------------")
+
+print("Student:", student2.student_name)
+print("Total:", student2.calculate_total())
+print("Percentage:", student2.calculate_percentage())
+print("Result:", student2.check_result())
